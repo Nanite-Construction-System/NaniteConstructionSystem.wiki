@@ -17,10 +17,22 @@ Your configuration file is called Config.xml. Edit this while the server is offl
 **ConstructionPowerPerStream** `Type: int | Default: 26`
 * Megawatts of power required per active construction nanite stream.
 ***
-<ConstructionMinTravelTime>16</ConstructionMinTravelTime>
-<ConstructionDistanceDivisor>5</ConstructionDistanceDivisor>
-<ConstructionNanitesPerUpgrade>3</ConstructionNanitesPerUpgrade>
-  <ConstructionNanitesNoUpgrade>3</ConstructionNanitesNoUpgrade>
+**ConstructionMinTravelTime** `Type: int | Default: 16`
+* Minimum time, in seconds, for a construction job to complete. Reduced by speed upgrades.
+***
+**ConstructionDistanceDivisor** `Type: int | Default: 5`
+* Base travel speed of construction nanites. Increased by speed upgrades.
+***
+**ConstructionNanitesPerUpgrade** `Type: int | Default: 3`
+* Amount of simultaneous streams added per construction upgrade installed.
+***
+**ConstructionNanitesNoUpgrade** `Type: int | Default: 3`
+* Amount of simultaneous streams when no upgrades have been installed yet.
+***
+**item** `Type: int | Default: 26`
+* Description
+***
+
   <ConstructionMaxBeaconDistance>300</ConstructionMaxBeaconDistance>
   <ProjectionEnabled>true</ProjectionEnabled>
   <ProjectionMaxStreams>15</ProjectionMaxStreams>
