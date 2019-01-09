@@ -1,16 +1,22 @@
 Welcome to the NaniteConstructionSystem wiki!
 
-Configuration
+# Configuration
 
-Your configuration file is called Config.xml. Edit this while the server is offline. In the future, commands will be added so hosts and admins can edit these values in-game.
+Your configuration file is called Config.xml. Edit this while the server is offline. In the future, commands will be added so hosts and admins can edit these values in-game with **/nanite config [_setting_] [_value_]**
 
+***
 **ConstructionEnabled** `Type: bool | Default: true`
-Determines whether construction/repair nanites will be functional at all on the server.
-
+* Determines whether construction/repair nanites will be functional at all on the server.
+***
 **ConstructionMaxStreams** `Type: int | Default: 15`
-
-<ConstructionEfficiency>0.5</ConstructionEfficiency>
-<ConstructionPowerPerStream>26</ConstructionPowerPerStream>
+* Determines a hard cap of blocks repaired/built simultaneously.
+***
+**ConstructionEfficiency** `Type: float | Default: 0.5`
+* Multiplier for how fast nanites build/repair all blocks.
+***
+**ConstructionPowerPerStream** `Type: int | Default: 26`
+* Megawatts of power required per active construction nanite stream.
+***
 <ConstructionMinTravelTime>16</ConstructionMinTravelTime>
 <ConstructionDistanceDivisor>5</ConstructionDistanceDivisor>
 <ConstructionNanitesPerUpgrade>3</ConstructionNanitesPerUpgrade>
