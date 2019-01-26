@@ -29,19 +29,35 @@ Your configuration file is called Config.xml. Edit this while the server is offl
 **ConstructionNanitesNoUpgrade** `Type: int | Default: 3`
 * Amount of simultaneous streams when no upgrades have been installed yet.
 ***
-**item** `Type: int | Default: 26`
-* Description
+**ConstructionMaxBeaconDistance** `Type: float | Default: 300`
+* Maximum distance, in meters, in which a construction/repair will be detected by Nanite Control Facility.
+***
+**ProjectionEnabled** `Type: bool | Default: true`
+* Determines whether projection building nanites will be functional at all on the server.
+***
+**ProjectionMaxStreams** `Type: int | Default: 15`
+* Determines a hard cap of projected blocks that will be started simultaneously.
+***
+**ProjectionPowerPerStream** `Type: int | Default: 26`
+* Megawatts of power required per active projection nanite stream.
+***
+**ProjectionMinTravelTime** `Type: int | Default: 16`
+* Minimum time, in seconds, for a projection nanite job to complete. Reduced by speed upgrades.
+***
+**ProjectionDistanceDivisor** `Type: int | Default: 5`
+* Base travel speed of projection nanites. Increased by speed upgrades.
+***
+**ProjectionNanitesPerUpgrade** `Type: int | Default: 3`
+* Amount of simultaneous streams added per construction upgrade installed.
+***
+**ProjectionNanitesNoUpgrade** `Type: int | Default: 1`
+* Amount of simultaneous streams when no upgrades have been installed yet.
+***
+**ProjectionMaxBeaconDistance** `Type: float | Default: 300`
+* Maximum distance, in meters, in which a projection will be detected by Nanite Control Facility.
 ***
 
-  <ConstructionMaxBeaconDistance>300</ConstructionMaxBeaconDistance>
-  <ProjectionEnabled>true</ProjectionEnabled>
-  <ProjectionMaxStreams>15</ProjectionMaxStreams>
-  <ProjectionPowerPerStream>26</ProjectionPowerPerStream>
-  <ProjectionMinTravelTime>16</ProjectionMinTravelTime>
-  <ProjectionDistanceDivisor>5</ProjectionDistanceDivisor>
-  <ProjectionNanitesPerUpgrade>3</ProjectionNanitesPerUpgrade>
-  <ProjectionNanitesNoUpgrade>1</ProjectionNanitesNoUpgrade>
-  <ProjectionMaxBeaconDistance>300</ProjectionMaxBeaconDistance>
+
   <CleanupEnabled>true</CleanupEnabled>
   <CleanupMaxStreams>15</CleanupMaxStreams>
   <CleanupCarryVolume>2.5</CleanupCarryVolume>
